@@ -1,0 +1,135 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 28rpx $page-padding $spacing-xl;
+  background: linear-gradient(180deg, #e9f0fb 0%, $color-bg-page 380rpx);
+}
+
+.hero {
+  @include hero-surface;
+  padding: 52rpx 34rpx 88rpx;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 22rpx;
+}
+
+.emblem {
+  width: 76rpx;
+  height: 76rpx;
+  border-radius: 20rpx;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1rpx solid rgba(255, 255, 255, 0.24);
+  @include flex-center;
+  gap: 6rpx;
+  flex-shrink: 0;
+}
+
+.emblemSpine {
+  width: 10rpx;
+  height: 36rpx;
+  border-radius: 4rpx;
+  background: #93c5fd;
+}
+
+.emblemPage {
+  width: 24rpx;
+  height: 36rpx;
+  border-radius: 4rpx 8rpx 8rpx 4rpx;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.brandText {
+  flex: 1;
+  min-width: 0;
+}
+
+.logo {
+  display: block;
+  font-size: 42rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  letter-spacing: 1rpx;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: rgba(226, 236, 255, 0.82);
+}
+
+.schoolBadge {
+  display: inline-flex;
+  margin-top: 24rpx;
+  padding: 8rpx 18rpx;
+  border-radius: $radius-round;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1rpx solid rgba(255, 255, 255, 0.18);
+}
+
+.school {
+  font-size: 23rpx;
+  color: #eef4ff;
+  font-weight: $font-weight-medium;
+}
+
+.card {
+  position: relative;
+  margin: -48rpx 10rpx 0;
+  @include card-surface;
+  padding: 38rpx 32rpx 34rpx;
+}
+
+.cardHeading {
+  display: block;
+  font-size: 32rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  margin-bottom: 28rpx;
+}
+
+.field {
+  margin-bottom: 26rpx;
+}
+
+.label {
+  display: block;
+  font-size: 24rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+  margin-bottom: 10rpx;
+}
+
+.input {
+  @include input-field;
+  width: 100%;
+  height: 88rpx;
+}
+
+.placeholder {
+  color: $color-text-disabled;
+}
+
+.btn {
+  @include btn-primary;
+  width: 100%;
+  margin-top: 32rpx;
+}
+
+.btnText {
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.tip {
+  display: block;
+  margin-top: 24rpx;
+  text-align: center;
+  font-size: 22rpx;
+  color: $color-text-disabled;
+}

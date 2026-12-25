@@ -1,0 +1,365 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx $page-padding 40rpx;
+}
+
+.withFooter {
+  padding-bottom: calc(156rpx + env(safe-area-inset-bottom));
+}
+
+.topBanner {
+  @include card-surface;
+  padding: 20rpx 24rpx;
+  margin-bottom: $spacing-md;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  background: linear-gradient(135deg, #f7faff 0%, #eef4ff 100%);
+  border-color: #d6e4fc;
+
+  &:active {
+    background: #e4eeff;
+  }
+}
+
+.bannerTitle {
+  display: block;
+  font-size: 26rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+}
+
+.bannerSub {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.bannerArrow {
+  flex-shrink: 0;
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+}
+
+.card {
+  @include card-surface;
+  padding: 28rpx;
+  margin-bottom: $spacing-md;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+
+.title {
+  display: block;
+  font-size: 34rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.listTitle {
+  display: block;
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.countPill {
+  padding: 4rpx 14rpx;
+  border-radius: $radius-round;
+  background: $color-bg-tint;
+  color: $color-primary-dark;
+  font-size: 22rpx;
+  font-weight: $font-weight-semibold;
+  flex-shrink: 0;
+}
+
+.hint {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: $color-text-tertiary;
+  line-height: $line-height-normal;
+}
+
+.flowRow {
+  display: flex;
+  gap: 10rpx;
+  margin: 22rpx 0 24rpx;
+}
+
+.flowStep {
+  flex: 1;
+  text-align: center;
+  padding: 12rpx 8rpx;
+  border-radius: $radius-sm;
+  background: $color-bg-subtle;
+  border: 1rpx solid $color-border;
+  font-size: 22rpx;
+  font-weight: $font-weight-medium;
+  color: $color-primary-dark;
+}
+
+.hero {
+  @include hero-surface;
+  padding: 30rpx;
+  margin-bottom: $spacing-md;
+}
+
+.heroLabel {
+  display: block;
+  font-size: 22rpx;
+  color: rgba(226, 236, 255, 0.78);
+}
+
+.heroCode {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 36rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  font-family: $font-mono;
+  word-break: break-all;
+}
+
+.heroPos {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: rgba(224, 235, 255, 0.85);
+}
+
+.kpiStrip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rpx;
+  margin-top: 22rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.kpiItem {
+  padding: 14rpx 6rpx;
+  text-align: center;
+  background: rgba(15, 34, 68, 0.34);
+}
+
+.kpiVal {
+  display: block;
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpiLab {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 21rpx;
+  color: rgba(220, 234, 255, 0.85);
+}
+
+.btnPrimary {
+  @include btn-primary;
+  width: 100%;
+  margin-bottom: 18rpx;
+}
+
+.btnText {
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.manual {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.input {
+  @include input-field;
+  flex: 1;
+  min-width: 0;
+  font-family: $font-mono;
+}
+
+.placeholder {
+  color: $color-text-disabled;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+}
+
+.btnSmall {
+  @include btn-tonal;
+  padding: 0 28rpx;
+  flex-shrink: 0;
+}
+
+.btnSmallText {
+  font-size: 26rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+}
+
+.scanItem {
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 4rpx;
+  }
+}
+
+.scanItem .row {
+  border-bottom: none;
+}
+
+.rowMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.rowTitle {
+  display: block;
+  font-size: 28rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.rowSub {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+  font-family: $font-mono;
+  word-break: break-all;
+}
+
+.okPill,
+.warnPill,
+.dangerPill {
+  flex-shrink: 0;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-round;
+  font-size: 22rpx;
+  font-weight: $font-weight-semibold;
+}
+
+.okPill {
+  color: $color-success;
+  background: $color-success-bg;
+}
+
+.warnPill {
+  color: $color-warning;
+  background: $color-warning-bg;
+}
+
+.dangerPill {
+  color: $color-error;
+  background: $color-error-bg;
+}
+
+.actions {
+  display: flex;
+  gap: 12rpx;
+  margin: 0 0 18rpx;
+}
+
+.btnTiny {
+  @include btn-pill;
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.btnTinyGhost {
+  @include btn-pill;
+  background: $color-bg-subtle;
+  border: 1rpx solid $color-border-strong;
+  color: $color-text-secondary;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  gap: 14rpx;
+  padding: 16rpx $page-padding calc(16rpx + env(safe-area-inset-bottom));
+  border-top: 1rpx solid $color-border;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: $shadow-float;
+}
+
+.retreat {
+  @include btn-tonal;
+  flex: 1;
+}
+
+.footerPrimary {
+  @include btn-primary;
+  flex: 1.5;
+  height: $button-height-md;
+}
+
+.resultStrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12rpx;
+  margin: 18rpx 0;
+}
+
+.resultBox {
+  padding: 16rpx 10rpx;
+  border-radius: $radius-md;
+  background: $color-bg-subtle;
+  border: 1rpx solid $color-border;
+  text-align: center;
+}
+
+.resultNum {
+  display: block;
+  font-size: 34rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  font-variant-numeric: tabular-nums;
+}
+
+.resultLab {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.btnNext {
+  @include btn-primary;
+  width: 100%;
+  margin-top: 20rpx;
+}

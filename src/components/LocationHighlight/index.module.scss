@@ -1,0 +1,138 @@
+@use '@/styles/variables.scss' as *;
+
+.box {
+  position: relative;
+  padding: 16rpx 20rpx 18rpx;
+  border-radius: 14rpx;
+  border-left: 8rpx solid $color-highlight-border;
+  margin-bottom: 14rpx;
+}
+
+.compact {
+  padding: 12rpx 16rpx 14rpx;
+  border-left-width: 6rpx;
+  margin-bottom: 10rpx;
+}
+
+.shelf {
+  background: $color-highlight-bg;
+  border-top: 1rpx solid #fde68a;
+  border-right: 1rpx solid #fde68a;
+  border-bottom: 1rpx solid #fde68a;
+}
+
+.wrong {
+  background: #fff7ed;
+  border-left-color: #ea580c;
+  border-top: 1rpx solid #fed7aa;
+  border-right: 1rpx solid #fed7aa;
+  border-bottom: 1rpx solid #fed7aa;
+
+  .label {
+    color: #9a3412;
+  }
+
+  .posText {
+    background-image: linear-gradient(
+      transparent 56%,
+      rgba(251, 146, 60, 0.42) 56%,
+      rgba(251, 146, 60, 0.42) 96%,
+      transparent 96%
+    );
+  }
+
+  .codePill {
+    background: #ffedd5;
+    border-color: #fdba74;
+  }
+
+  .codeText,
+  .copyHint {
+    color: #9a3412;
+  }
+}
+
+.muted {
+  background: $color-bg-subtle;
+  border-left-color: $color-border-strong;
+  border-top: 1rpx solid $color-border;
+  border-right: 1rpx solid $color-border;
+  border-bottom: 1rpx solid $color-border;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12rpx;
+  margin-bottom: 8rpx;
+  flex-wrap: wrap;
+}
+
+.label {
+  font-size: 21rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-highlight-muted;
+  letter-spacing: 1rpx;
+}
+
+.codePill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 4rpx 12rpx;
+  border-radius: $radius-round;
+  background: #fef3c7;
+  border: 1rpx solid #fcd34d;
+
+  &:active {
+    opacity: 0.78;
+  }
+}
+
+.codeText {
+  font-size: 20rpx;
+  font-family: $font-mono;
+  font-weight: $font-weight-semibold;
+  color: #78350f;
+}
+
+.copyHint {
+  font-size: 19rpx;
+  color: #b45309;
+  font-weight: $font-weight-medium;
+}
+
+.posWrap {
+  display: block;
+}
+
+.posText {
+  display: inline;
+  font-size: 31rpx;
+  font-weight: $font-weight-bold;
+  color: $color-highlight-text;
+  line-height: 1.55;
+  padding: 2rpx 6rpx;
+  border-radius: 6rpx;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  background-image: linear-gradient(
+    transparent 54%,
+    $color-highlight-bar-strong 54%,
+    $color-highlight-bar-strong 96%,
+    transparent 96%
+  );
+}
+
+.compact .posText {
+  font-size: 27rpx;
+  line-height: 1.5;
+}
+
+.mutedText {
+  display: block;
+  font-size: 26rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-tertiary;
+}

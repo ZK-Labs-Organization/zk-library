@@ -1,0 +1,201 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx $page-padding 44rpx;
+  color: $color-text-primary;
+}
+
+.filterCard {
+  @include card-surface;
+  padding: 22rpx;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.input {
+  @include input-field;
+  flex: 1;
+  min-width: 0;
+}
+
+.placeholder {
+  color: $color-text-disabled;
+}
+
+.queryBtn {
+  @include btn-primary;
+  height: $button-height-md;
+  padding: 0 30rpx;
+  flex-shrink: 0;
+  box-shadow: none;
+  font-size: 27rpx;
+}
+
+.pickers {
+  display: flex;
+  gap: 12rpx;
+  margin-top: 14rpx;
+}
+
+.pickerWrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.pickerPill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8rpx;
+  height: 68rpx;
+  padding: 0 20rpx;
+  border-radius: $radius-md;
+  background: $color-bg-subtle;
+  border: 1rpx solid $color-border;
+}
+
+.pickerText {
+  font-size: 24rpx;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+  @include text-ellipsis;
+}
+
+.pickerArrow {
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+  flex-shrink: 0;
+}
+
+.error {
+  display: block;
+  margin-top: 16rpx;
+  padding: 16rpx 20rpx;
+  border-radius: $radius-md;
+  color: $color-error;
+  background: $color-error-bg;
+  font-size: 24rpx;
+}
+
+.summaryBar {
+  display: block;
+  margin: 20rpx 4rpx 4rpx;
+  font-size: 23rpx;
+  color: $color-text-tertiary;
+  font-weight: $font-weight-medium;
+}
+
+.card {
+  @include card-surface;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding: 26rpx;
+  margin-top: 14rpx;
+  font-size: 26rpx;
+}
+
+.cardHeading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  line-height: 1.35;
+}
+
+.monoMeta {
+  display: block;
+  color: $color-text-secondary;
+  font-size: 23rpx;
+  font-family: $font-mono;
+  overflow-wrap: anywhere;
+}
+
+.positionWrap {
+  display: block;
+  margin-top: 6rpx;
+}
+
+.positionHighlight {
+  display: inline;
+  font-size: 27rpx;
+  font-weight: $font-weight-bold;
+  color: $color-highlight-text;
+  line-height: 1.5;
+  padding: 2rpx 6rpx;
+  border-radius: 6rpx;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  background-image: linear-gradient(
+    transparent 56%,
+    $color-highlight-bar 56%,
+    $color-highlight-bar 96%,
+    transparent 96%
+  );
+}
+
+.positionEmpty {
+  display: block;
+  font-size: 25rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-tertiary;
+}
+
+.meta {
+  display: block;
+  color: $color-text-tertiary;
+  font-size: 23rpx;
+  overflow-wrap: anywhere;
+}
+
+.historyButton {
+  @include btn-pill;
+  align-self: flex-start;
+  margin-top: 10rpx;
+}
+
+.history {
+  margin-top: 10rpx;
+  border-top: 1rpx solid $color-divider;
+  padding-top: 14rpx;
+}
+
+.event {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+  padding: 10rpx 0 10rpx 18rpx;
+  border-left: 3rpx solid #c7daf9;
+  margin-bottom: 8rpx;
+}
+
+.eventType {
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.pager {
+  display: flex;
+  gap: 14rpx;
+  margin-top: 24rpx;
+}
+
+.pageBtn {
+  @include btn-outline;
+  flex: 1;
+  height: 80rpx;
+}

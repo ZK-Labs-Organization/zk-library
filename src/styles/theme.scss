@@ -1,0 +1,52 @@
+// ============================================
+// 主题配色变量（高校图书馆馆员工作台：深墨蓝 + 纸感中性灰）
+// ============================================
+
+// 品牌主题色
+$color-primary: #1f4fa3;
+$color-primary-light: #3b76d8;
+$color-primary-dark: #15397a;
+
+// 功能色（高可读语义色）
+$color-success: #0f7650;
+$color-success-bg: #e7f7f0;
+$color-warning: #a1560b;
+$color-warning-bg: #fff4e5;
+$color-error: #b92b32;
+$color-error-bg: #fef0f0;
+$color-info: #2563eb;
+
+// 背景色
+$color-bg-page: #f3f6fb;
+$color-bg-card: #ffffff;
+$color-bg-subtle: #f7f9fc;
+$color-bg-hover: #eef3fa;
+$color-bg-dark: #0f2244;
+$background-hero: linear-gradient(145deg, #0f2244 0%, #1b3d7a 60%, #2453a3 100%);
+$background-primary-btn: linear-gradient(135deg, #1d4a99 0%, #2962c7 100%);
+$color-bg-tint: #eef4ff;
+
+// 文本色
+$color-text-primary: #162033;
+$color-text-secondary: #465468;
+$color-text-tertiary: #64748b;
+$color-text-disabled: #8a99ad;
+$color-text-white: #ffffff;
+
+// 边框色
+$color-border: #e3eaf4;
+$color-border-strong: #d0dbe9;
+$color-divider: #eef2f7;
+
+// 业务色
+$color-side-a: #2563eb;
+$color-side-b: #7c3aed;
+$color-mono: #0f1b33;
+
+// 位置高亮标记色（醒目琥珀黄荧光笔风格）
+$color-highlight-bg: #fffbeb;
+$color-highlight-border: #f59e0b;
+$color-highlight-bar: rgba(251, 191, 36, 0.52);
+$color-highlight-bar-strong: rgba(250, 204, 21, 0.68);
+$color-highlight-text: #1c1917;
+$color-highlight-muted: #78350f;

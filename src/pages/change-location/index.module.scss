@@ -1,0 +1,117 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx $page-padding 40rpx;
+}
+
+.card {
+  @include card-surface;
+  padding: 28rpx;
+  margin-bottom: $spacing-md;
+}
+
+.title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.sub {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: $color-text-tertiary;
+  line-height: $line-height-normal;
+}
+
+.btnPrimary {
+  @include btn-primary;
+  width: 100%;
+  margin: 22rpx 0 16rpx;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.input {
+  @include input-field;
+  flex: 1;
+  min-width: 0;
+  font-family: $font-mono;
+}
+
+.placeholder {
+  color: $color-text-disabled;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+}
+
+.btnInline {
+  @include btn-tonal;
+  padding: 0 28rpx;
+  flex-shrink: 0;
+}
+
+.cellBox {
+  @include hero-surface;
+  padding: 26rpx;
+  margin-bottom: 24rpx;
+}
+
+.cellLabel {
+  display: block;
+  font-size: 22rpx;
+  color: rgba(226, 236, 255, 0.8);
+  font-family: $font-mono;
+}
+
+.cellCode {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 32rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  font-family: $font-mono;
+  word-break: break-all;
+}
+
+.cellHighlightWrap {
+  display: block;
+  margin-top: 12rpx;
+}
+
+.cellHighlight {
+  display: inline;
+  font-size: 28rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1.5;
+  padding: 2rpx 6rpx;
+  border-radius: 6rpx;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  background-image: linear-gradient(
+    transparent 56%,
+    rgba(250, 204, 21, 0.45) 56%,
+    rgba(250, 204, 21, 0.45) 96%,
+    transparent 96%
+  );
+}
+
+.btnMove {
+  @include btn-primary;
+  width: 100%;
+  margin-bottom: 14rpx;
+}
+
+.btnWarnOutline {
+  @include btn-outline;
+  width: 100%;
+  border-color: #f1c79c;
+  color: $color-warning;
+  background: $color-warning-bg;
+}

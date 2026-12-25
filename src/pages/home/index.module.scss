@@ -1,0 +1,545 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding-bottom: 36rpx;
+}
+
+.error {
+  margin: 20rpx $page-padding 0;
+  padding: 18rpx 22rpx;
+  border-radius: $radius-md;
+  background: $color-error-bg;
+  border: 1rpx solid #f6cdd0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.errorText {
+  flex: 1;
+  min-width: 0;
+  font-size: 24rpx;
+  color: $color-error;
+}
+
+.retryBtn {
+  @include btn-pill;
+  height: 52rpx;
+  background: $color-bg-card;
+  color: $color-error;
+  border: 1rpx solid #ebb7bc;
+  flex-shrink: 0;
+}
+
+.heroWrap {
+  background: linear-gradient(180deg, #0f2244 0%, #1b3d7a 72%, $color-bg-page 72%);
+  padding: 12rpx $page-padding 0;
+}
+
+.readerWrap {
+  padding: 28rpx $page-padding 40rpx;
+}
+
+.hero {
+  background: linear-gradient(145deg, #132c59 0%, #1e468a 65%, #2758ad 100%);
+  border-radius: $radius-hero;
+  padding: 28rpx;
+  border: 1rpx solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 14rpx 36rpx rgba(15, 34, 68, 0.22);
+}
+
+.content {
+  padding: 0 $page-padding;
+}
+
+.headingRow,
+.selector,
+.cardHeading,
+.row,
+.logRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.headingText {
+  flex: 1;
+  min-width: 0;
+}
+
+.library,
+.role,
+.entryTitle,
+.entryDesc,
+.cardTitle,
+.empty {
+  display: block;
+}
+
+.library {
+  color: $color-text-white;
+  font-size: 40rpx;
+  font-weight: $font-weight-bold;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.role {
+  color: rgba(218, 232, 255, 0.86);
+  font-size: 24rpx;
+  margin-top: 8rpx;
+}
+
+.loadingTip {
+  display: block;
+  margin-top: 14rpx;
+  color: #cfe0ff;
+  font-size: 22rpx;
+}
+
+.date {
+  color: #edf4ff;
+  font-size: 23rpx;
+  font-weight: $font-weight-medium;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1rpx solid rgba(255, 255, 255, 0.18);
+  padding: 8rpx 16rpx;
+  border-radius: $radius-round;
+}
+
+.selector {
+  margin-top: 22rpx;
+  padding: 16rpx 20rpx;
+  border-radius: $radius-md;
+  color: $color-text-white;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1rpx solid rgba(255, 255, 255, 0.14);
+  font-size: 25rpx;
+}
+
+.selectorLabel {
+  font-weight: $font-weight-medium;
+}
+
+.selectorAction {
+  font-size: 23rpx;
+  color: #d6e6ff;
+}
+
+.branchList {
+  margin-top: 10rpx;
+  max-height: 340rpx;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  box-shadow: $shadow-popup;
+  overflow: hidden;
+}
+
+.branchOption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18rpx 22rpx;
+  color: $color-text-primary;
+  font-size: 25rpx;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.branchActive {
+  color: $color-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.branchChecked {
+  font-size: 21rpx;
+  padding: 4rpx 12rpx;
+  border-radius: $radius-round;
+  background: $color-bg-tint;
+  color: $color-primary-dark;
+  font-weight: $font-weight-semibold;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rpx;
+  margin-top: 22rpx;
+  border-radius: 18rpx;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.metric {
+  min-width: 0;
+  padding: 18rpx 8rpx;
+  text-align: center;
+  background: rgba(15, 34, 68, 0.34);
+}
+
+.value,
+.label {
+  display: block;
+}
+
+.value {
+  color: $color-text-white;
+  font-size: 36rpx;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.label {
+  color: rgba(220, 234, 255, 0.85);
+  font-size: 22rpx;
+  margin-top: 6rpx;
+}
+
+.note {
+  display: block;
+  color: rgba(224, 235, 255, 0.78);
+  font-size: 21rpx;
+  margin-top: 14rpx;
+  line-height: 1.45;
+}
+
+.section {
+  display: block;
+  margin: 30rpx 4rpx 16rpx;
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14rpx;
+}
+
+.entry {
+  @include card-surface;
+  min-height: 126rpx;
+  padding: 20rpx 18rpx;
+  display: flex;
+  align-items: center;
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}
+
+.entryIcon {
+  @include flex-center;
+  width: 64rpx;
+  height: 64rpx;
+  flex-shrink: 0;
+  border-radius: 18rpx;
+}
+
+.tone_blue {
+  background: #eaf1ff;
+  color: $color-primary-dark;
+}
+
+.tone_indigo {
+  background: #eef0ff;
+  color: #4338ca;
+}
+
+.tone_amber {
+  background: #fff4e0;
+  color: $color-warning;
+}
+
+.tone_green {
+  background: #e6f6ef;
+  color: $color-success;
+}
+
+.icon {
+  width: 36rpx;
+  height: 36rpx;
+}
+
+.mark {
+  font-size: 28rpx;
+  font-weight: $font-weight-bold;
+}
+
+.entryText {
+  flex: 1;
+  min-width: 0;
+  margin-left: 14rpx;
+}
+
+.entryTitle {
+  color: $color-text-primary;
+  font-size: 28rpx;
+  font-weight: $font-weight-bold;
+}
+
+.entryDesc {
+  color: $color-text-tertiary;
+  font-size: 22rpx;
+  margin-top: 4rpx;
+}
+
+.tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12rpx;
+  margin-top: 14rpx;
+}
+
+.tool {
+  @include card-surface;
+  padding: 18rpx 12rpx;
+  text-align: center;
+  border-radius: 18rpx;
+
+  &:active {
+    background: $color-bg-tint;
+  }
+}
+
+.toolTitle {
+  display: block;
+  font-size: 26rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+}
+
+.toolSub {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 21rpx;
+  color: $color-text-tertiary;
+}
+
+.card {
+  @include card-surface;
+  padding: 26rpx;
+  margin-top: 18rpx;
+}
+
+.cardTitle {
+  color: $color-text-primary;
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+}
+
+.row {
+  border-top: 1rpx solid $color-divider;
+  padding: 18rpx 0;
+
+  &:first-of-type {
+    margin-top: 14rpx;
+  }
+
+  &:last-child {
+    padding-bottom: 4rpx;
+  }
+
+  &:active {
+    background: $color-bg-subtle;
+  }
+}
+
+.logRow {
+  border-top: 1rpx solid $color-divider;
+  padding: 16rpx 0;
+
+  &:first-of-type {
+    margin-top: 14rpx;
+  }
+
+  &:last-child {
+    padding-bottom: 4rpx;
+  }
+}
+
+.logDot {
+  width: 10rpx;
+  height: 10rpx;
+  border-radius: 50%;
+  background: $color-primary-light;
+  flex-shrink: 0;
+}
+
+.rowName {
+  flex: 1;
+  min-width: 0;
+  color: $color-text-secondary;
+  font-size: 25rpx;
+  overflow-wrap: anywhere;
+}
+
+.taskInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.taskHeading,
+.taskProgress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12rpx;
+}
+
+.taskName {
+  flex: 1;
+  min-width: 0;
+  font-size: 27rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  overflow-wrap: anywhere;
+}
+
+.taskProgress {
+  margin-top: 10rpx;
+}
+
+.taskProgress .progress {
+  flex: 1;
+  margin-top: 0;
+}
+
+.progressText {
+  flex-shrink: 0;
+  color: $color-text-secondary;
+  font-size: 22rpx;
+  font-variant-numeric: tabular-nums;
+}
+
+.taskMeta {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.progress {
+  height: 10rpx;
+  margin-top: 8rpx;
+  border-radius: $radius-round;
+  overflow: hidden;
+  background: #e6eef9;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: $radius-round;
+  background: linear-gradient(90deg, #2558b5, #4d88f0);
+}
+
+.badge,
+.more,
+.time,
+.empty {
+  font-size: 22rpx;
+}
+
+.badge {
+  color: $color-primary-dark;
+  background: $color-bg-tint;
+  border-radius: $radius-round;
+  padding: 5rpx 14rpx;
+  font-weight: $font-weight-semibold;
+  flex-shrink: 0;
+}
+
+.time,
+.empty {
+  color: $color-text-tertiary;
+}
+
+.empty {
+  margin-top: 14rpx;
+}
+
+.more {
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+.readerLibrary {
+  display: block;
+  margin-bottom: 8rpx;
+  color: #cfe0ff;
+  font-size: 24rpx;
+}
+
+.readerSub {
+  display: block;
+  margin-top: 10rpx;
+  color: rgba(224, 236, 255, 0.82);
+  font-size: 24rpx;
+  line-height: 1.45;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  margin-top: 26rpx;
+  background: $color-bg-card;
+  padding: 8rpx;
+  border-radius: 18rpx;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding-left: 16rpx;
+  height: 76rpx;
+  color: $color-text-primary;
+  font-size: 26rpx;
+}
+
+.placeholder {
+  color: $color-text-disabled;
+}
+
+.searchButton {
+  @include btn-primary;
+  height: 76rpx;
+  width: 118rpx;
+  min-width: 118rpx;
+  border-radius: 14rpx;
+  font-size: 27rpx;
+  box-shadow: none;
+}
+
+.readerActions {
+  display: flex;
+  gap: 14rpx;
+  margin-top: 18rpx;
+}
+
+.readerAction {
+  @include button-reset;
+  flex: 1;
+  min-width: 0;
+  height: 78rpx;
+  border-radius: 16rpx;
+  font-size: 26rpx;
+  font-weight: $font-weight-medium;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1rpx solid rgba(255, 255, 255, 0.18);
+  color: $color-text-white;
+
+  &:active {
+    background: rgba(255, 255, 255, 0.24);
+  }
+}

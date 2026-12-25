@@ -1,0 +1,50 @@
+@use '@/styles/variables.scss' as *;
+
+.space {
+  height: calc(132rpx + env(safe-area-inset-bottom));
+}
+
+.bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  gap: 10rpx;
+  padding: 12rpx 20rpx calc(14rpx + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 1rpx solid $color-border;
+  box-shadow: $shadow-float;
+}
+
+.link,
+.active {
+  @include button-reset;
+  flex: 1;
+  min-width: 0;
+  min-height: 88rpx;
+  flex-direction: column;
+  gap: 6rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+  background: transparent;
+  border-radius: 18rpx;
+  transition: background $transition-fast, color $transition-fast;
+}
+
+.active {
+  background: $color-bg-tint;
+  color: $color-primary-dark;
+  font-weight: $font-weight-bold;
+}
+
+.icon {
+  width: 38rpx;
+  height: 38rpx;
+}
+
+.link::after,
+.active::after {
+  border: 0;
+}

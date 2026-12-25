@@ -1,0 +1,219 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx $page-padding 40rpx;
+}
+
+.searchCard {
+  @include card-surface;
+  padding: 24rpx;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.inputBox {
+  flex: 1;
+  min-width: 0;
+  height: $button-height-md;
+  background: $color-bg-subtle;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-md;
+  padding: 0 20rpx;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  font-size: 27rpx;
+  color: $color-text-primary;
+}
+
+.clearBtn {
+  @include flex-center;
+  width: 44rpx;
+  height: 44rpx;
+  margin-left: 8rpx;
+  border-radius: 50%;
+  background: #e2e8f0;
+  flex-shrink: 0;
+
+  &:active {
+    background: #cbd5e1;
+  }
+}
+
+.clearText {
+  font-size: 28rpx;
+  line-height: 1;
+  color: $color-text-secondary;
+  font-weight: $font-weight-bold;
+}
+
+.errorWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.retryBtn {
+  @include btn-tonal;
+  padding: 0 40rpx;
+  margin-top: -32rpx;
+}
+
+.placeholder {
+  color: $color-text-disabled;
+}
+
+.searchBtn {
+  @include btn-primary;
+  height: $button-height-md;
+  min-width: 120rpx;
+  padding: 0 24rpx;
+  box-shadow: none;
+}
+
+.searchBtnText {
+  font-size: 27rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.scanLink {
+  @include btn-tonal;
+  width: 100%;
+  height: 76rpx;
+  margin-top: 14rpx;
+  font-size: 26rpx;
+}
+
+.modeText {
+  display: block;
+  margin: 22rpx 4rpx 4rpx;
+  font-size: 23rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-tertiary;
+}
+
+.card {
+  margin-top: 16rpx;
+  @include card-surface;
+  padding: 26rpx;
+}
+
+.biblioHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+  padding-bottom: 20rpx;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.biblioMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  line-height: 1.35;
+}
+
+.meta {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: $color-text-tertiary;
+  @include text-ellipsis;
+}
+
+.callNo {
+  display: inline-block;
+  margin-top: 12rpx;
+  font-size: 23rpx;
+  color: $color-primary-dark;
+  background: $color-bg-tint;
+  border-radius: $radius-xs;
+  padding: 6rpx 14rpx;
+  font-family: $font-mono;
+  font-weight: $font-weight-semibold;
+}
+
+.availBox,
+.availBoxEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  min-width: 96rpx;
+  padding: 10rpx 16rpx;
+  border-radius: 16rpx;
+}
+
+.availBox {
+  background: $color-success-bg;
+}
+
+.availBoxEmpty {
+  background: $color-error-bg;
+}
+
+.availLabel {
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.availValue {
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-success;
+  font-variant-numeric: tabular-nums;
+}
+
+.availNone {
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-error;
+  font-variant-numeric: tabular-nums;
+}
+
+.unavailNote {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 23rpx;
+  color: $color-text-tertiary;
+}
+
+.itemRow {
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 4rpx;
+  }
+}
+
+.itemTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12rpx;
+}
+
+.barcode {
+  font-size: 23rpx;
+  color: $color-text-tertiary;
+  font-family: $font-mono;
+}

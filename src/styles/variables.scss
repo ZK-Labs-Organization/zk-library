@@ -1,0 +1,209 @@
+// 必须转发和使用 theme.scss
+@forward './theme.scss';
+@use './theme.scss' as *;
+
+// ============================================
+// 全局 SCSS 变量与设计规范
+// ============================================
+
+$screen-width: 750rpx;
+$page-padding: 28rpx;
+$page-spacing: 28rpx;
+$max-content-width: 694rpx;
+
+// 间距系统
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+// 圆角系统
+$radius-xs: 8rpx;
+$radius-sm: 12rpx;
+$radius-md: 16rpx;
+$radius-lg: 20rpx;
+$radius-xl: 24rpx;
+$radius-hero: 28rpx;
+$radius-button: 18rpx;
+$radius-round: 999rpx;
+
+// 按钮高度
+$button-height-sm: 64rpx;
+$button-height-md: 84rpx;
+$button-height-lg: 92rpx;
+
+// 阴影系统
+$shadow-card: 0 4rpx 20rpx rgba(15, 34, 68, 0.045);
+$shadow-card-hover: 0 8rpx 28rpx rgba(15, 34, 68, 0.08);
+$shadow-float: 0 -6rpx 24rpx rgba(15, 34, 68, 0.06);
+$shadow-popup: 0 16rpx 48rpx rgba(15, 23, 42, 0.18);
+$shadow-btn-primary: 0 8rpx 20rpx rgba(31, 79, 163, 0.22);
+
+// 字体大小与家族
+$font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+$font-size-xs: 22rpx;
+$font-size-sm: 24rpx;
+$font-size-md: 28rpx;
+$font-size-lg: 32rpx;
+$font-size-xl: 36rpx;
+$font-size-xxl: 42rpx;
+
+// 行高
+$line-height-tight: 1.3;
+$line-height-normal: 1.5;
+$line-height-loose: 1.75;
+
+// 字重
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// 过渡动画
+$transition-fast: 0.15s ease;
+$transition-base: 0.25s ease;
+$transition-slow: 0.35s ease;
+
+// ============================================
+// 常用 Mixin
+// ============================================
+@mixin text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@mixin text-ellipsis-multi($lines: 2) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: $lines;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@mixin clearfix {
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin scroll-x-container {
+  white-space: nowrap;
+}
+
+@mixin scroll-x-item($width) {
+  display: inline-block;
+  width: $width;
+  vertical-align: top;
+  white-space: normal;
+}
+
+@mixin button-reset {
+  padding: 0;
+  margin: 0;
+  line-height: normal;
+  text-align: inherit;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: transparent;
+
+  &::after {
+    border: none;
+  }
+}
+
+@mixin card-surface {
+  background: $color-bg-card;
+  border: 1rpx solid $color-border;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-card;
+}
+
+@mixin hero-surface {
+  background: $background-hero;
+  border-radius: $radius-hero;
+  box-shadow: 0 12rpx 32rpx rgba(15, 34, 68, 0.18);
+}
+
+@mixin input-field {
+  height: $button-height-md;
+  background: $color-bg-subtle;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-md;
+  padding: 0 22rpx;
+  font-size: 27rpx;
+  color: $color-text-primary;
+  box-sizing: border-box;
+}
+
+@mixin btn-primary {
+  @include button-reset;
+  height: $button-height-lg;
+  border-radius: $radius-button;
+  background: $background-primary-btn;
+  color: $color-text-white;
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  box-shadow: $shadow-btn-primary;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.99);
+  }
+}
+
+@mixin btn-tonal {
+  @include button-reset;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  background: $color-bg-tint;
+  color: $color-primary-dark;
+  font-size: 27rpx;
+  font-weight: $font-weight-semibold;
+
+  &:active {
+    background: #dce8ff;
+  }
+}
+
+@mixin btn-outline {
+  @include button-reset;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  background: $color-bg-card;
+  border: 2rpx solid $color-border-strong;
+  color: $color-text-secondary;
+  font-size: 27rpx;
+  font-weight: $font-weight-medium;
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}
+
+@mixin btn-pill {
+  @include button-reset;
+  height: 58rpx;
+  padding: 0 22rpx;
+  border-radius: $radius-round;
+  background: $color-bg-tint;
+  color: $color-primary-dark;
+  font-size: 23rpx;
+  font-weight: $font-weight-semibold;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
